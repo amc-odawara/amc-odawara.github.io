@@ -90,6 +90,9 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
 .stove-photo-slot{display:flex;justify-content:center;align-items:center;min-height:160px;aspect-ratio:16/10;border:1.5px dashed #71859a;border-radius:8px;background:#111e31;color:#b7c4d3;text-align:center;padding:16px;font-size:.9rem}
 @media(max-width:700px){.stove-photo-slot{min-height:155px}}
 @media(max-width:700px){.stove-sys-parts{grid-template-columns:1fr}}
+
+/* AMC past works: awards followed by a vertical, expandable photo archive */
+.works-awards{display:grid;gap:12px;margin:18px 0 34px}.works-award{background:#101e30;border:1px solid #51667e;border-radius:12px;padding:17px 18px;display:flex;gap:15px;align-items:flex-start}.works-award .trophy{font-size:1.55rem;color:#e7bd80;line-height:1.4}.works-award strong{display:block;font-size:1.05rem}.works-award small{color:#c3d4e5}.works-stack{display:flex;flex-direction:column;gap:26px}.works-entry{background:#101e30;border:1px solid #43576d;border-radius:12px;padding:16px}.works-entry img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain;border-radius:8px;margin:0 auto 12px}.works-entry figcaption{color:#cbdbea;font-size:.9rem}.works-intro{color:#c4d3e3}.works-empty{border:1px dashed #647b94;border-radius:12px;padding:32px 16px;text-align:center;color:#c3d4e5;background:#15263a}
 </style>
 <link rel="canonical" href="https://amc-odawara.github.io/">
 <meta property="og:type" content="website">
@@ -119,7 +122,7 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
 <button class="switch" data-section="vehicles" aria-pressed="false"><span class="switch-icon">▣</span><span class="switch-label"><span class="jp">販売 CAR &amp; BIKE</span><span class="en">Cars &amp; Bikes</span></span></button>
 <button class="switch" data-section="products" aria-pressed="false"><span class="switch-icon">⚙</span><span class="switch-label"><span class="jp">販売パーツ＆ホビー</span><span class="en">Parts &amp; Toys</span></span></button>
 <button class="switch" data-section="service" aria-pressed="false"><span class="switch-icon">🔧</span><span class="switch-label"><span class="jp">車検＆整備</span><span class="en">Inspection &amp; Repair</span></span></button>
-<button class="switch" disabled title="今後の追加メニュー用" aria-label="予備・ハザード"><span class="switch-icon" style="color:#d9a2a2">△</span><span class="switch-label">SPARE</span></button>
+<button class="switch" data-section="works" aria-pressed="false"><span class="switch-icon" aria-hidden="true">▣</span><span class="switch-label"><span class="jp">過去の作品集</span><span class="en">Past Works</span></span></button>
 <button class="switch" disabled title="今後の追加メニュー用" aria-label="予備・送風"><span class="switch-icon">≋</span><span class="switch-label">SPARE</span></button>
 </div>
 <div class="dial-holder"><div class="dial-title">SOCIAL & CONTACT CONTROL</div><div class="dials">
@@ -129,6 +132,25 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
 </div></div>
 </nav>
 <main class="main">
+<section class="panel" id="works" data-panel="works" hidden>
+  <div class="eyebrow">AMC CUSTOM MOTORCYCLES &amp; RESTORATION</div>
+  <h2><span class="jp">過去の作品集</span><span class="en">Past Works</span></h2>
+  <h3><span class="jp">受賞歴</span><span class="en">Awards</span> / AWARDS</h3>
+  <div class="works-awards">
+    <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>ムーンアイズカスタムショー</strong><small><span class="jp">最優秀賞 受賞</span><span class="en">Grand Prize</span></small></div></div>
+    <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>ホットロッドカスタムショー</strong><small><span class="jp">受賞（賞の正式名称は確認中）</span><span class="en">Award received (official title to be confirmed)</span></small></div></div>
+    <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>ハーレー COOL賞</strong><small><span class="jp">受賞</span><span class="en">COOL Award</span></small></div></div>
+  </div>
+  <h3><span class="jp">過去の作品一覧</span><span class="en">Works Gallery</span> / WORKS</h3>
+  <p class="works-intro"><span class="jp">AMCがこれまでに手掛けたバイクの作品を順次掲載していきます。</span><span class="en">A growing collection of motorcycles built, customized and restored by AMC.</span></p>
+  <div class="works-stack" id="worksGallery" aria-label="過去の作品写真">
+    <!-- Add each motorcycle as a figure. Example:
+    <figure class="works-entry"><img src="images/works/bike-001.jpg" alt="AMC製作車両" loading="lazy"><figcaption>車両名・製作内容</figcaption></figure>
+    -->
+    <div class="works-empty"><span class="jp">作品写真は準備中です。順次追加していきます。</span><span class="en">Photos coming soon. New works will be added here.</span></div>
+  </div>
+</section>
+
 <section class="panel is-active" id="home" data-panel="home">
   <div class="eyebrow">ACCESS & INFORMATION</div><h2><span class="jp">店舗アクセス</span><span class="en">Visit AMC</span></h2>
   <p><span class="jp">クルマ・バイク、旧車やカスタムのご相談はAMCへ。ご来店前にご連絡ください。</span><span class="en">AMC specializes in cars, motorcycles, classics and custom vehicles. Please contact us before visiting.</span></p>
