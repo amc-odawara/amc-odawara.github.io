@@ -93,6 +93,10 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
 
 /* AMC past works: awards followed by a vertical, expandable photo archive */
 .works-awards{display:grid;gap:12px;margin:18px 0 34px}.works-award{background:#101e30;border:1px solid #51667e;border-radius:12px;padding:17px 18px;display:flex;gap:15px;align-items:flex-start}.works-award .trophy{font-size:1.55rem;color:#e7bd80;line-height:1.4}.works-award strong{display:block;font-size:1.05rem}.works-award small{color:#c3d4e5}.works-stack{display:flex;flex-direction:column;gap:26px}.works-entry{background:#101e30;border:1px solid #43576d;border-radius:12px;padding:16px}.works-entry.photo-slot{margin:0;width:100%;max-width:760px;aspect-ratio:16/9;box-sizing:border-box;align-self:center;border-style:dashed}
+.works-award-detail{flex:1;min-width:0}
+.works-award-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.works-award-photos img{display:block;width:100%;height:auto;border-radius:8px}
+@media(max-width:700px){.works-award-photos{grid-template-columns:1fr}}
 .works-award:first-child{border-color:#e7bd80}
 .works-entry img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain;border-radius:8px;margin:0 auto 12px}.works-entry figcaption{color:#cbdbea;font-size:.9rem}.works-intro{color:#c4d3e3}.works-empty{border:1px dashed #647b94;border-radius:12px;padding:32px 16px;text-align:center;color:#c3d4e5;background:#15263a}
 </style>
@@ -140,7 +144,12 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
   <h3><span class="jp">受賞歴</span><span class="en">Awards</span> / AWARDS</h3>
   <div class="works-awards">
     <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>2019 ｜ BEST JAPANESE CAR</strong><small><span class="jp">第28回 ヨコハマ ホットロッド・カスタムショー</span><span class="en">28th Annual Yokohama Hot Rod Custom Show</span></small></div></div>
-    <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>2014 ｜ COOL!</strong><small><span class="jp">第23回 ヨコハマ ホットロッド・カスタムショー</span><span class="en">23rd Annual Yokohama Hot Rod Custom Show</span></small></div></div>
+    <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div class="works-award-detail"><strong>2014 ｜ COOL!</strong><small><span class="jp">第23回 ヨコハマ ホットロッド・カスタムショー</span><span class="en">23rd Annual Yokohama Hot Rod Custom Show</span></small>
+      <div class="works-award-photos">
+        <img src="images/works/2014-cool-side.webp" width="1536" height="1152" loading="lazy" alt="ゴールドのカスタムバイクを横から見た展示風景">
+        <img src="images/works/2014-cool-front.webp" width="1536" height="1152" loading="lazy" alt="フロントカウルと前輪を斜め前から見た展示風景">
+      </div>
+    </div></div>
     <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>2010 ｜ <span class="jp">最優秀賞</span><span class="en">Grand Prize</span></strong><small><span class="jp">ムーンアイズカスタムショー</span><span class="en">Mooneyes Custom Show</span></small></div></div>
     <div class="works-award"><span class="trophy" aria-hidden="true">★</span><div><strong>1997 ｜ <span class="jp">アクティブ ビークル賞</span><span class="en">Active Vehicle Award</span></strong><small><span class="jp">第11回 ムーンアイズ・ストリート・カー・ナショナルズ</span><span class="en">11th Annual Mooneyes Street Car Nationals</span></small></div></div>
   </div>
