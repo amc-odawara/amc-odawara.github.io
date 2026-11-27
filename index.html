@@ -92,14 +92,16 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
 @media(max-width:700px){.stove-sys-parts{grid-template-columns:1fr}}
 
 /* AMC past works: awards followed by a vertical, expandable photo archive */
-.works-awards{display:grid;gap:12px;margin:18px 0 34px}.works-award{background:#101e30;border:1px solid #51667e;border-radius:12px;padding:17px 18px;display:flex;gap:15px;align-items:flex-start}.works-award .trophy{font-size:1.55rem;color:#e7bd80;line-height:1.4}.works-award strong{display:block;font-size:1.05rem}.works-award small{color:#c3d4e5}.works-entry{margin:0;background:#101e30;border:1px solid #43576d;border-radius:12px;padding:16px}.works-entry.photo-slot{width:100%;aspect-ratio:16/9;box-sizing:border-box;align-self:center;border-style:dashed}
+.works-awards{display:grid;gap:12px;margin:18px 0 34px}.works-award{background:#101e30;border:1px solid #51667e;border-radius:12px;padding:17px 18px;display:flex;gap:15px;align-items:flex-start}.works-award .trophy{font-size:1.55rem;color:#e7bd80;line-height:1.4}.works-award strong{display:block;font-size:1.05rem}.works-award small{color:#c3d4e5}.works-entry{margin:0;background:#101e30;border:1px solid #43576d;border-radius:12px;padding:16px}.works-entry:not(:has(img[src]:not([src=""]))){display:none}
+#works:has(.works-entry img[src]:not([src=""])) .works-intro{display:none}
 .works-award-detail{flex:1;min-width:0}
 .works-stack,.works-award-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .works-award-photos{margin-top:12px}
 .works-award-photos img{display:block;width:100%;height:auto;border-radius:8px}
 @media(max-width:700px){.works-stack,.works-award-photos{grid-template-columns:1fr}}
 .works-award:first-child{border-color:#e7bd80}
-.works-entry img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain;border-radius:8px;margin:0 auto 12px}.works-entry figcaption{color:#cbdbea;font-size:.9rem}.works-intro{color:#c4d3e3}.works-empty{border:1px dashed #647b94;border-radius:12px;padding:32px 16px;text-align:center;color:#c3d4e5;background:#15263a}
+.works-entry img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:8px}.works-entry figcaption{margin-top:12px}
+@media(max-width:700px){.works-entry img{aspect-ratio:auto}}.works-entry figcaption{color:#cbdbea;font-size:.9rem}.works-intro{color:#c4d3e3}.works-empty{border:1px dashed #647b94;border-radius:12px;padding:32px 16px;text-align:center;color:#c3d4e5;background:#15263a}
 </style>
 <link rel="canonical" href="https://amc-odawara.github.io/">
 <meta property="og:type" content="website">
@@ -157,10 +159,19 @@ button,input{font:inherit}a{color:#b3e3ff}a:hover{text-decoration-thickness:2px}
   <h3><span class="jp">過去の作品一覧</span><span class="en">Works Gallery</span></h3>
   <p class="works-intro"><span class="jp">作品写真は準備中です。</span><span class="en">Photos coming soon.</span></p>
   <div class="works-stack" id="worksGallery" aria-label="過去の作品写真">
-    <!-- Replace each placeholder with a vehicle photo and caption as photos become available. -->
-    <figure class="works-entry photo-slot" aria-hidden="true"></figure>
-    <figure class="works-entry photo-slot" aria-hidden="true"></figure>
-    <figure class="works-entry photo-slot" aria-hidden="true"></figure>
+    <!-- Add an img with src and alt inside each figure. An optional figcaption follows the image. -->
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
+    <figure class="works-entry"></figure>
   </div>
 </section>
 
